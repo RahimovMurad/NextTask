@@ -1,0 +1,15 @@
+export type Destination = { id:string; city:string; country:string; price:number; days:number; rating:number; image:string; description:string };
+export const destinations: Destination[] = [
+ {id:"bali",city:"Bali",country:"Indonesia",price:899,days:7,rating:4.9,image:"https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200",description:"A relaxed island escape filled with beaches, temples and rice terraces."},
+ {id:"paris",city:"Paris",country:"France",price:1199,days:5,rating:4.8,image:"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200",description:"Discover art, food and timeless streets in the city of lights."},
+ {id:"kyoto",city:"Kyoto",country:"Japan",price:1399,days:8,rating:4.9,image:"https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200",description:"Walk through peaceful gardens, shrines and traditional neighborhoods."},
+ {id:"santorini",city:"Santorini",country:"Greece",price:999,days:6,rating:4.7,image:"https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=1200",description:"White villages, blue domes and sunsets over the Aegean Sea."},
+ {id:"dubai",city:"Dubai",country:"UAE",price:799,days:4,rating:4.6,image:"https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200",description:"Experience desert adventures, modern architecture and warm hospitality."},
+ {id:"new-york",city:"New York",country:"USA",price:1099,days:6,rating:4.7,image:"https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=1200",description:"Feel the energy of iconic neighborhoods, museums and city lights."},
+ {id:"rome",city:"Rome",country:"Italy",price:949,days:5,rating:4.8,image:"https://images.unsplash.com/photo-1529260830199-42c24126f198?w=1200",description:"A living museum of ancient history, beautiful piazzas and local cuisine."},
+ {id:"cape-town",city:"Cape Town",country:"South Africa",price:1299,days:7,rating:4.8,image:"https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=1200",description:"Mountains, coastlines and unforgettable food at the tip of Africa."},
+ {id:"reykjavik",city:"Reykjavik",country:"Iceland",price:1499,days:6,rating:4.7,image:"https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=1200",description:"Chase waterfalls, hot springs and the northern lights."},
+ {id:"lisbon",city:"Lisbon",country:"Portugal",price:699,days:5,rating:4.6,image:"https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=1200",description:"Colorful streets, ocean views and some of Europe's best food."},
+ {id:"queenstown",city:"Queenstown",country:"New Zealand",price:1599,days:8,rating:4.9,image:"https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=1200",description:"Adventure, lakes and mountain scenery in one spectacular destination."},
+ {id:"marrakech",city:"Marrakech",country:"Morocco",price:749,days:5,rating:4.5,image:"https://images.unsplash.com/photo-1597212720157-7f3b2f93e99e?w=1200",description:"Explore lively markets, riads and colorful North African traditions."}
+];

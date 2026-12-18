@@ -1,0 +1,1 @@
+export function Footer(){return <footer className="mt-20 bg-slate-900 px-5 py-10 text-white"><div className="mx-auto max-w-6xl"><h2 className="text-xl font-bold">TravelGo</h2><p className="mt-2 text-slate-300">Make your next trip unforgettable.</p><p className="mt-8 text-sm text-slate-400">© 2026 TravelGo. Built for travel lovers.</p></div></footer>}

@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function NotFound(){return <div className="mx-auto max-w-2xl px-5 py-32 text-center"><h1 className="text-6xl font-black">404</h1><p className="mt-4 text-xl">This destination could not be found.</p><Link href="/destinations" className="mt-8 inline-block text-teal-700">Back to destinations →</Link></div>}

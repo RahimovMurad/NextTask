@@ -1,0 +1,1 @@
+export default function Favorites() { return <section className="mx-auto max-w-6xl px-5 py-20"><p className="font-semibold text-teal-700">YOUR SAVED TRIPS</p><h1 className="mt-3 text-5xl font-black">Favorites</h1><p className="mt-6 text-slate-600">Your favorite destinations will appear here.</p></section>; }
